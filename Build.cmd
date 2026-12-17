@@ -26,7 +26,7 @@ if not exist "%OUT%\CloudPlayer\CloudPlayer.exe" goto :fail
 if not exist "%OUT%\CloudPlayer\www\index.html" goto :fail
 if not exist "%OUT%\CloudPlayer\www\radio.js" goto :fail
 copy /y "asi\target\x86_64-pc-windows-msvc\release\vi_radio.dll" "%OUT%\soundcloud_radio.asi" >nul || goto :fail
-for %%F in (soundcloud_radio.toml LICENSE README.md CHANGELOG.md) do (
+for %%F in (soundcloud_radio.toml LICENSE README.md RU_README.md CHANGELOG.md) do (
   copy /y "%%F" "%OUT%\" >nul || goto :fail
 )
 xcopy "docs\*" "%OUT%\docs\" /E /I /Y >nul || goto :fail
