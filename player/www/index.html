@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://w.soundcloud.com/player/api.js; frame-src https://w.soundcloud.com; img-src 'self' https://*.sndcdn.com; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Cloud Radio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img width="42" height="42" src="icon.png" alt=""><h1>Cloud Radio</h1><span id="mode"></span></header>
+<form id="choose">
+<label for="source">Трек или плейлист SoundCloud</label>
+<div class="line"><input id="source" placeholder="Ссылка или код SoundCloud" autocapitalize="off" autocomplete="off" spellcheck="false" required maxlength="8192"><button>Открыть</button></div>
+</form>
+<p id="status" role="status" aria-live="polite">Для приватного плейлиста вставьте код из «Поделиться → Встроить».</p>
+<div id="widget"><div class="blank"><img src="icon.png" width="82" height="82" alt=""><strong>SoundCloud</strong></div></div>
+<footer><span id="help"></span><button type="button" id="hide" hidden>Свернуть в трей</button></footer>
+<script src="radio.js"></script>
+</body></html>

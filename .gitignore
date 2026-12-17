@@ -1,0 +1,24 @@
+asi/target/
+dist/
+player/bin/
+player/obj/
+*.log
+*.user
+.vs/
+SHA256SUMS.txt
+
+# Local player data, archives and binaries
+/CloudPlayer/
+/Profile/
+/upload/
+/out/
+*.asi
+*.dll
+*.exe
+*.pdb
+*.dmp
+*.zip
+bindings.ini
+cloud_rgba.bin
+.env
+.env.*

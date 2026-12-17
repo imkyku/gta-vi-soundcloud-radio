@@ -1,0 +1,25 @@
+name: Ошибка Cloud Radio
+description: Сообщить о проблеме со сборкой, установкой или работой станции
+title: "[Ошибка]: "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Версии и режим запуска
+      description: Укажи версию Cloud Radio, загрузчика, Windows и образа игры. Если ошибка при сборке, добавь версию .NET SDK.
+      placeholder: Cloud Radio 0.1.4, VODKA 0.7.7, Windows 11, образ 1.0.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Шаги для повторения
+      description: Опиши по порядку, что ты сделал, что ожидал и что произошло.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Фрагмент журнала
+      description: Добавь строки вокруг ошибки из soundcloud_radio.log, журнала загрузчика или вывода Build.cmd. Убери секретные ссылки, iframe с токенами, данные аккаунта и личные пути.
+      render: text

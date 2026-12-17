@@ -1,0 +1,8 @@
+# Changes take effect after restarting the game.
+volume_db = -5
+controller_skip = true
+keyboard_skip = true
+album_art = true
+custom_icon = true
+beat_tracking = false
+world_radios = false
